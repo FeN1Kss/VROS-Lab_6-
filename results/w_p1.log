@@ -1,0 +1,1 @@
+{"tag": "w_p1", "world": 1, "b": 96, "B": 96, "lr": 0.02, "epochs": 3, "steps_per_epoch": 72, "total_steps": 216, "acc": 0.8383513592516808, "auc": 0.9778120613197414, "max_loss_last_epoch": 0.6847277283668518, "final_loss": 0.484277606010437, "diverged": false, "n_th": 3}

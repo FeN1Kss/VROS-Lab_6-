@@ -1,0 +1,124 @@
+{"event": "start", "attempt": 0, "resumed_step": 0, "t": 1797011185.9593415}
+{"event": "step", "step": 1, "epoch": 0, "loss": 2.074018955230713, "t": 1797011186.2671444, "attempt": 0}
+{"event": "step", "step": 2, "epoch": 0, "loss": 2.0643486976623535, "t": 1797011186.4761672, "attempt": 0}
+{"event": "step", "step": 3, "epoch": 0, "loss": 2.053466796875, "t": 1797011186.700736, "attempt": 0}
+{"event": "step", "step": 4, "epoch": 0, "loss": 2.0435242652893066, "t": 1797011186.9265234, "attempt": 0}
+{"event": "step", "step": 5, "epoch": 0, "loss": 2.023263692855835, "t": 1797011187.1192114, "attempt": 0}
+{"event": "step", "step": 6, "epoch": 0, "loss": 2.0076160430908203, "t": 1797011187.332419, "attempt": 0}
+{"event": "step", "step": 7, "epoch": 0, "loss": 1.995964527130127, "t": 1797011187.5269458, "attempt": 0}
+{"event": "step", "step": 8, "epoch": 0, "loss": 1.9975578784942627, "t": 1797011187.730661, "attempt": 0}
+{"event": "step", "step": 9, "epoch": 0, "loss": 1.9349067211151123, "t": 1797011187.923247, "attempt": 0}
+{"event": "step", "step": 10, "epoch": 0, "loss": 1.9512279033660889, "t": 1797011188.1116664, "attempt": 0}
+{"event": "ckpt", "step": 10, "t": 1797011188.1430433, "attempt": 0}
+{"event": "step", "step": 11, "epoch": 0, "loss": 1.9147288799285889, "t": 1797011188.3275993, "attempt": 0}
+{"event": "step", "step": 12, "epoch": 0, "loss": 1.9399347305297852, "t": 1797011188.5112238, "attempt": 0}
+{"event": "step", "step": 13, "epoch": 0, "loss": 1.980469822883606, "t": 1797011188.6938505, "attempt": 0}
+{"event": "step", "step": 14, "epoch": 0, "loss": 2.012359142303467, "t": 1797011188.898842, "attempt": 0}
+{"event": "step", "step": 15, "epoch": 0, "loss": 1.844684362411499, "t": 1797011189.0944986, "attempt": 0}
+{"event": "step", "step": 16, "epoch": 0, "loss": 1.9404810667037964, "t": 1797011189.2949386, "attempt": 0}
+{"event": "step", "step": 17, "epoch": 0, "loss": 1.861128568649292, "t": 1797011189.491775, "attempt": 0}
+{"event": "step", "step": 18, "epoch": 0, "loss": 1.7387721538543701, "t": 1797011189.6944978, "attempt": 0}
+{"event": "step", "step": 19, "epoch": 0, "loss": 1.7731201648712158, "t": 1797011189.8979163, "attempt": 0}
+{"event": "step", "step": 20, "epoch": 0, "loss": 1.7960994243621826, "t": 1797011190.0871968, "attempt": 0}
+{"event": "ckpt", "step": 20, "t": 1797011190.1096036, "attempt": 0}
+{"event": "step", "step": 21, "epoch": 0, "loss": 1.7417399883270264, "t": 1797011190.2983563, "attempt": 0}
+{"event": "step", "step": 22, "epoch": 0, "loss": 1.6805355548858643, "t": 1797011190.5224056, "attempt": 0}
+{"event": "step", "step": 23, "epoch": 0, "loss": 1.6342382431030273, "t": 1797011190.7157326, "attempt": 0}
+{"event": "step", "step": 24, "epoch": 0, "loss": 1.5857548713684082, "t": 1797011190.899573, "attempt": 0}
+{"event": "start", "attempt": 1, "resumed_step": 20, "t": 1797011228.1204853}
+{"event": "step", "step": 21, "epoch": 0, "loss": 1.7417399883270264, "t": 1797011228.3560762, "attempt": 1}
+{"event": "step", "step": 22, "epoch": 0, "loss": 1.6805355548858643, "t": 1797011228.5408616, "attempt": 1}
+{"event": "step", "step": 23, "epoch": 0, "loss": 1.6342382431030273, "t": 1797011228.7283328, "attempt": 1}
+{"event": "step", "step": 24, "epoch": 0, "loss": 1.5857548713684082, "t": 1797011228.9294581, "attempt": 1}
+{"event": "step", "step": 25, "epoch": 0, "loss": 1.5678772926330566, "t": 1797011229.1404452, "attempt": 1}
+{"event": "step", "step": 26, "epoch": 0, "loss": 1.5150291919708252, "t": 1797011229.3498218, "attempt": 1}
+{"event": "step", "step": 27, "epoch": 0, "loss": 1.4448858499526978, "t": 1797011229.5452845, "attempt": 1}
+{"event": "step", "step": 28, "epoch": 0, "loss": 1.3536752462387085, "t": 1797011229.726758, "attempt": 1}
+{"event": "step", "step": 29, "epoch": 0, "loss": 1.3709156513214111, "t": 1797011229.9202719, "attempt": 1}
+{"event": "step", "step": 30, "epoch": 0, "loss": 1.375490427017212, "t": 1797011230.0962362, "attempt": 1}
+{"event": "ckpt", "step": 30, "t": 1797011230.1193564, "attempt": 1}
+{"event": "step", "step": 31, "epoch": 0, "loss": 1.2689990997314453, "t": 1797011230.3524613, "attempt": 1}
+{"event": "step", "step": 32, "epoch": 0, "loss": 1.3345367908477783, "t": 1797011230.5574286, "attempt": 1}
+{"event": "step", "step": 33, "epoch": 0, "loss": 1.1550493240356445, "t": 1797011230.7381492, "attempt": 1}
+{"event": "step", "step": 34, "epoch": 0, "loss": 1.2112963199615479, "t": 1797011230.9142802, "attempt": 1}
+{"event": "step", "step": 35, "epoch": 0, "loss": 1.2757676839828491, "t": 1797011231.1022332, "attempt": 1}
+{"event": "step", "step": 36, "epoch": 0, "loss": 1.383481740951538, "t": 1797011231.3411248, "attempt": 1}
+{"event": "step", "step": 37, "epoch": 1, "loss": 1.643692135810852, "t": 1797011231.5731132, "attempt": 1}
+{"event": "step", "step": 38, "epoch": 1, "loss": 1.7783782482147217, "t": 1797011231.7588353, "attempt": 1}
+{"event": "step", "step": 39, "epoch": 1, "loss": 1.6974360942840576, "t": 1797011231.9554896, "attempt": 1}
+{"event": "step", "step": 40, "epoch": 1, "loss": 1.5591845512390137, "t": 1797011232.1663272, "attempt": 1}
+{"event": "ckpt", "step": 40, "t": 1797011232.1906843, "attempt": 1}
+{"event": "step", "step": 41, "epoch": 1, "loss": 1.3677059412002563, "t": 1797011232.4309738, "attempt": 1}
+{"event": "step", "step": 42, "epoch": 1, "loss": 1.181747555732727, "t": 1797011232.675546, "attempt": 1}
+{"event": "step", "step": 43, "epoch": 1, "loss": 1.2418007850646973, "t": 1797011232.9084415, "attempt": 1}
+{"event": "step", "step": 44, "epoch": 1, "loss": 1.3024494647979736, "t": 1797011233.1173193, "attempt": 1}
+{"event": "step", "step": 45, "epoch": 1, "loss": 1.4191880226135254, "t": 1797011233.3135104, "attempt": 1}
+{"event": "step", "step": 46, "epoch": 1, "loss": 1.305436372756958, "t": 1797011233.5149925, "attempt": 1}
+{"event": "step", "step": 47, "epoch": 1, "loss": 1.2858707904815674, "t": 1797011233.7342792, "attempt": 1}
+{"event": "step", "step": 48, "epoch": 1, "loss": 1.187131404876709, "t": 1797011233.925801, "attempt": 1}
+{"event": "step", "step": 49, "epoch": 1, "loss": 1.2338595390319824, "t": 1797011234.1330183, "attempt": 1}
+{"event": "step", "step": 50, "epoch": 1, "loss": 1.0995525121688843, "t": 1797011234.3365266, "attempt": 1}
+{"event": "ckpt", "step": 50, "t": 1797011234.3602986, "attempt": 1}
+{"event": "step", "step": 51, "epoch": 1, "loss": 1.1754789352416992, "t": 1797011234.5869954, "attempt": 1}
+{"event": "step", "step": 52, "epoch": 1, "loss": 1.1991357803344727, "t": 1797011234.7708278, "attempt": 1}
+{"event": "step", "step": 53, "epoch": 1, "loss": 1.078000545501709, "t": 1797011234.9582775, "attempt": 1}
+{"event": "step", "step": 54, "epoch": 1, "loss": 1.0688655376434326, "t": 1797011235.1628919, "attempt": 1}
+{"event": "step", "step": 55, "epoch": 1, "loss": 0.9905113577842712, "t": 1797011235.3592262, "attempt": 1}
+{"event": "step", "step": 56, "epoch": 1, "loss": 1.095047116279602, "t": 1797011235.540701, "attempt": 1}
+{"event": "step", "step": 57, "epoch": 1, "loss": 0.9892511963844299, "t": 1797011235.7390769, "attempt": 1}
+{"event": "step", "step": 58, "epoch": 1, "loss": 0.9424108266830444, "t": 1797011235.9457564, "attempt": 1}
+{"event": "step", "step": 59, "epoch": 1, "loss": 1.0134191513061523, "t": 1797011236.137265, "attempt": 1}
+{"event": "step", "step": 60, "epoch": 1, "loss": 0.9323643445968628, "t": 1797011236.3255365, "attempt": 1}
+{"event": "ckpt", "step": 60, "t": 1797011236.348725, "attempt": 1}
+{"event": "step", "step": 61, "epoch": 1, "loss": 0.8799886703491211, "t": 1797011236.548538, "attempt": 1}
+{"event": "step", "step": 62, "epoch": 1, "loss": 0.847275972366333, "t": 1797011236.7560818, "attempt": 1}
+{"event": "step", "step": 63, "epoch": 1, "loss": 1.1681216955184937, "t": 1797011236.938879, "attempt": 1}
+{"event": "step", "step": 64, "epoch": 1, "loss": 0.9419755935668945, "t": 1797011237.1335518, "attempt": 1}
+{"event": "step", "step": 65, "epoch": 1, "loss": 0.937322735786438, "t": 1797011237.3252861, "attempt": 1}
+{"event": "step", "step": 66, "epoch": 1, "loss": 1.1083729267120361, "t": 1797011237.5116334, "attempt": 1}
+{"event": "step", "step": 67, "epoch": 1, "loss": 0.787078320980072, "t": 1797011237.6980975, "attempt": 1}
+{"event": "step", "step": 68, "epoch": 1, "loss": 0.8795321583747864, "t": 1797011237.902364, "attempt": 1}
+{"event": "step", "step": 69, "epoch": 1, "loss": 1.033993124961853, "t": 1797011238.1102521, "attempt": 1}
+{"event": "step", "step": 70, "epoch": 1, "loss": 0.9169845581054688, "t": 1797011238.3182333, "attempt": 1}
+{"event": "ckpt", "step": 70, "t": 1797011238.3396192, "attempt": 1}
+{"event": "step", "step": 71, "epoch": 1, "loss": 0.7533290386199951, "t": 1797011238.528964, "attempt": 1}
+{"event": "step", "step": 72, "epoch": 1, "loss": 0.9720752239227295, "t": 1797011238.735081, "attempt": 1}
+{"event": "step", "step": 73, "epoch": 2, "loss": 0.8615127801895142, "t": 1797011238.9226606, "attempt": 1}
+{"event": "step", "step": 74, "epoch": 2, "loss": 0.8220826387405396, "t": 1797011239.123115, "attempt": 1}
+{"event": "step", "step": 75, "epoch": 2, "loss": 0.8256704211235046, "t": 1797011239.310221, "attempt": 1}
+{"event": "step", "step": 76, "epoch": 2, "loss": 0.7795974016189575, "t": 1797011239.4912949, "attempt": 1}
+{"event": "step", "step": 77, "epoch": 2, "loss": 0.6957196593284607, "t": 1797011239.6892796, "attempt": 1}
+{"event": "step", "step": 78, "epoch": 2, "loss": 0.8233704566955566, "t": 1797011239.8928304, "attempt": 1}
+{"event": "step", "step": 79, "epoch": 2, "loss": 0.7368512153625488, "t": 1797011240.106595, "attempt": 1}
+{"event": "step", "step": 80, "epoch": 2, "loss": 0.9494421482086182, "t": 1797011240.3060684, "attempt": 1}
+{"event": "ckpt", "step": 80, "t": 1797011240.3283207, "attempt": 1}
+{"event": "step", "step": 81, "epoch": 2, "loss": 1.0873843431472778, "t": 1797011240.5565643, "attempt": 1}
+{"event": "step", "step": 82, "epoch": 2, "loss": 0.8773754835128784, "t": 1797011240.7437527, "attempt": 1}
+{"event": "step", "step": 83, "epoch": 2, "loss": 1.0256385803222656, "t": 1797011240.9387712, "attempt": 1}
+{"event": "step", "step": 84, "epoch": 2, "loss": 0.664238452911377, "t": 1797011241.1543882, "attempt": 1}
+{"event": "step", "step": 85, "epoch": 2, "loss": 0.8788394927978516, "t": 1797011241.3760488, "attempt": 1}
+{"event": "step", "step": 86, "epoch": 2, "loss": 0.7217675447463989, "t": 1797011241.593726, "attempt": 1}
+{"event": "step", "step": 87, "epoch": 2, "loss": 1.0384598970413208, "t": 1797011241.7906516, "attempt": 1}
+{"event": "step", "step": 88, "epoch": 2, "loss": 0.7052233219146729, "t": 1797011241.9897835, "attempt": 1}
+{"event": "step", "step": 89, "epoch": 2, "loss": 0.9550039768218994, "t": 1797011242.2023928, "attempt": 1}
+{"event": "step", "step": 90, "epoch": 2, "loss": 0.7052496671676636, "t": 1797011242.4462075, "attempt": 1}
+{"event": "ckpt", "step": 90, "t": 1797011242.4734633, "attempt": 1}
+{"event": "step", "step": 91, "epoch": 2, "loss": 1.0341036319732666, "t": 1797011242.717782, "attempt": 1}
+{"event": "step", "step": 92, "epoch": 2, "loss": 0.7289561033248901, "t": 1797011242.940956, "attempt": 1}
+{"event": "step", "step": 93, "epoch": 2, "loss": 0.8270982503890991, "t": 1797011243.1390865, "attempt": 1}
+{"event": "step", "step": 94, "epoch": 2, "loss": 0.8281391263008118, "t": 1797011243.3304052, "attempt": 1}
+{"event": "step", "step": 95, "epoch": 2, "loss": 0.804812490940094, "t": 1797011243.5256414, "attempt": 1}
+{"event": "step", "step": 96, "epoch": 2, "loss": 0.7822693586349487, "t": 1797011243.7346613, "attempt": 1}
+{"event": "step", "step": 97, "epoch": 2, "loss": 0.7383897304534912, "t": 1797011243.9389117, "attempt": 1}
+{"event": "step", "step": 98, "epoch": 2, "loss": 0.7695765495300293, "t": 1797011244.1556106, "attempt": 1}
+{"event": "step", "step": 99, "epoch": 2, "loss": 0.7413383722305298, "t": 1797011244.3731465, "attempt": 1}
+{"event": "step", "step": 100, "epoch": 2, "loss": 0.7354353070259094, "t": 1797011244.6013336, "attempt": 1}
+{"event": "ckpt", "step": 100, "t": 1797011244.623341, "attempt": 1}
+{"event": "step", "step": 101, "epoch": 2, "loss": 0.7358723878860474, "t": 1797011244.8225994, "attempt": 1}
+{"event": "step", "step": 102, "epoch": 2, "loss": 0.634440004825592, "t": 1797011245.0449283, "attempt": 1}
+{"event": "step", "step": 103, "epoch": 2, "loss": 0.5933486223220825, "t": 1797011245.2249017, "attempt": 1}
+{"event": "step", "step": 104, "epoch": 2, "loss": 0.5941247940063477, "t": 1797011245.4164188, "attempt": 1}
+{"event": "step", "step": 105, "epoch": 2, "loss": 0.6767715215682983, "t": 1797011245.5964773, "attempt": 1}
+{"event": "step", "step": 106, "epoch": 2, "loss": 0.6334938406944275, "t": 1797011245.7871983, "attempt": 1}
+{"event": "step", "step": 107, "epoch": 2, "loss": 0.6359103322029114, "t": 1797011245.96384, "attempt": 1}
+{"event": "step", "step": 108, "epoch": 2, "loss": 0.6480240225791931, "t": 1797011246.1475759, "attempt": 1}

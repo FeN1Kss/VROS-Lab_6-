@@ -1,0 +1,65 @@
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r4.json
+  18.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r4.json
+  22.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r4.json
+  22.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r4.json
+  22.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r4.json
+  24.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r4.json
+  24.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r4.json
+  18.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r4.json
+  18.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r5.json
+  19.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r5.json
+  23.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r5.json
+  23.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r5.json
+  23.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r5.json
+  25.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r5.json
+  25.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r5.json
+  19.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r5.json
+  18.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r6.json
+  20.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r6.json
+  24.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r6.json
+  23.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r6.json
+  23.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r6.json
+  25.4 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r6.json
+  25.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r6.json
+  18.4 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r6.json
+  18.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r7.json
+  20.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r7.json
+  24.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r7.json
+  23.7 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r7.json
+  24.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r7.json
+  26.0 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r7.json
+  25.7 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r7.json
+  19.0 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r7.json
+  18.4 s
+DONE

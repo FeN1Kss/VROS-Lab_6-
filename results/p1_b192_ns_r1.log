@@ -1,0 +1,11 @@
+W1211 17:46:44.917000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1211 17:46:44.917000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:46:44.917000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:46:44.917000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:46:44.917000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1211 17:46:46.695000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1211 17:46:46.695000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:46:46.695000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:46:46.695000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:46:46.695000 23340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+{"sync": "ddp_nosync", "world": 1, "b": 192, "B": 192, "t_step_ms": 231.652500006021, "t_total_s": 12.148697300071944, "X": 790.2081814107879, "n_th": 3}

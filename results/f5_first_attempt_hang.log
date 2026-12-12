@@ -1,0 +1,97 @@
+W1211 17:57:16.128000 17012 .venv\Lib\site-packages\torch\distributed\run.py:982] 
+W1211 17:57:16.128000 17012 .venv\Lib\site-packages\torch\distributed\run.py:982] *****************************************
+W1211 17:57:16.128000 17012 .venv\Lib\site-packages\torch\distributed\run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1211 17:57:16.128000 17012 .venv\Lib\site-packages\torch\distributed\run.py:982] *****************************************
+[W1211 17:57:16.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [DESKTOP-IEOOEUT]:29500 (system error: 10049 - “ребуемый адрес дл€ своего контекста неверен.).
+W1211 17:57:16.149000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1211 17:57:16.149000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:57:16.149000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:57:16.149000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:57:16.149000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1211 17:57:18.180000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1211 17:57:18.180000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:57:18.180000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:57:18.180000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:57:18.180000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+[W1211 17:57:22.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [DESKTOP-IEOOEUT]:29500 (system error: 10049 - “ребуемый адрес дл€ своего контекста неверен.).
+[W1211 17:57:22.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [DESKTOP-IEOOEUT]:29500 (system error: 10049 - “ребуемый адрес дл€ своего контекста неверен.).
+W1211 17:57:31.383000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 22364 closing signal CTRL_C_EVENT
+W1211 17:58:01.382000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1047] Unable to shutdown process 22364 via 0, forcefully exiting via 0
+E1211 17:58:31.387000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1061] Process 22364 did not exit after CTRL_C_EVENT within 30s; abandoning and continuing teardown. Worker may be in uninterruptible kernel sleep (e.g. wedged on GPU/NIC); host may need to be recycled.
+E1211 17:58:31.387000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1002] failed (exitcode: 1) local_rank: 1 (pid: 18888) of binary: D:\maksLabs\lab6\.venv\Scripts\python.exe
+W1211 17:58:31.387000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 22364 closing signal SIGTERM
+W1211 17:58:31.391000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1211 17:58:31.391000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:58:31.391000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:58:31.391000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:58:31.391000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1211 17:58:31.392000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1211 17:58:31.392000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 17:58:31.392000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 17:58:31.392000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 17:58:31.392000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+[W1211 17:58:35.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [DESKTOP-IEOOEUT]:29500 (system error: 10049 - “ребуемый адрес дл€ своего контекста неверен.).
+[W1211 17:58:35.000000000 socket.cpp:764] [c10d] The client socket has failed to connect to [DESKTOP-IEOOEUT]:29500 (system error: 10049 - “ребуемый адрес дл€ своего контекста неверен.).
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "d:\maksLabs\lab6\train.py", line 118, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "d:\maksLabs\lab6\train.py", line 47, in main
+[rank0]:     net = DDP(model) if distributed else model
+[rank0]:           ~~~^^^^^^^
+[rank0]:   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\nn\parallel\distributed.py", line 1076, in __init__
+[rank0]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\utils.py", line 299, in _verify_param_shape_across_processes
+[rank0]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: RuntimeError: [C:\actions-runner\_work\pytorch\pytorch\third_party\gloo\gloo\transport\uv\unbound_buffer.cc:101] Timed out waiting 1800000ms for send operation to complete
+W1211 18:28:40.143000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 20176 closing signal CTRL_C_EVENT
+W1211 18:29:10.188000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1047] Unable to shutdown process 20176 via 0, forcefully exiting via 0
+E1211 18:29:40.191000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1061] Process 20176 did not exit after CTRL_C_EVENT within 30s; abandoning and continuing teardown. Worker may be in uninterruptible kernel sleep (e.g. wedged on GPU/NIC); host may need to be recycled.
+E1211 18:29:40.197000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1002] failed (exitcode: 1) local_rank: 0 (pid: 5868) of binary: D:\maksLabs\lab6\.venv\Scripts\python.exe
+W1211 18:29:40.199000 17012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:1028] Sending process 20176 closing signal SIGTERM
+Traceback (most recent call last):
+  File "d:\maksLabs\lab6\launch.py", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\errors\__init__.py", line 384, in wrapper
+    result = f(*args, **kwargs)
+  File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\run.py", line 1138, in main
+    run(args)
+    ~~~^^^^^^
+  File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\run.py", line 1129, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\launcher\api.py", line 197, in __call__
+    return launch_agent(
+        self._config,
+    ...<2 lines>...
+        health_check_server=self._health_check_server,
+    )
+  File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\launcher\api.py", line 386, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-11_18:28:40
+  host      : DESKTOP-IEOOEUT
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 5868) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

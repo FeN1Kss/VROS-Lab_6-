@@ -1,0 +1,15 @@
+W1211 20:28:55.869000 23204 .venv\Lib\site-packages\torch\distributed\run.py:982] 
+W1211 20:28:55.869000 23204 .venv\Lib\site-packages\torch\distributed\run.py:982] *****************************************
+W1211 20:28:55.869000 23204 .venv\Lib\site-packages\torch\distributed\run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1211 20:28:55.869000 23204 .venv\Lib\site-packages\torch\distributed\run.py:982] *****************************************
+W1211 20:28:55.958000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGHUP
+W1211 20:28:55.958000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 20:28:55.958000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 20:28:55.958000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 20:28:55.958000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGHUP'
+W1211 20:28:57.593000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Failed to register signal handler for SIGQUIT
+W1211 20:28:57.593000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] Traceback (most recent call last):
+W1211 20:28:57.593000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]   File "D:\maksLabs\lab6\.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py", line 545, in start
+W1211 20:28:57.593000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549]     sig = getattr(signal, sig_name.strip())
+W1211 20:28:57.593000 23204 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\api.py:549] AttributeError: module 'signal' has no attribute 'SIGQUIT'
+{"sync": "manual", "world": 2, "b": 96, "B": 192, "t_step_ms": 194.42100000014761, "t_total_s": 9.956330600034562, "X": 964.2106500528091, "n_th": 3, "t_sync_ms": 22.297099996649195}

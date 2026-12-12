@@ -1,0 +1,73 @@
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 equiv.py
+  22.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r1.json
+  20.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r1.json
+  26.7 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r1.json
+  26.0 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r1.json
+  26.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r1.json
+  28.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r1.json
+  27.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r1.json
+  20.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r1.json
+  19.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r2.json
+  21.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r2.json
+  26.4 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r2.json
+  25.9 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r2.json
+  26.9 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r2.json
+  29.0 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r2.json
+  28.3 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r2.json
+  20.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r2.json
+  21.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 bench.py --sync none --b 192 --out results\single_b192_r3.json
+  22.0 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync manual --b 96 --out results\p2_manual_r3.json
+  25.9 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp --b 96 --out results\p2_ddp_r3.json
+  27.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 bench.py --sync ddp_nosync --b 96 --out results\p2_ns_r3.json
+  28.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 192 --out results\p1_b192_ddp_r3.json
+  30.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 192 --out results\p1_b192_ns_r3.json
+  28.4 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp --b 96 --out results\p1_b96_ddp_r3.json
+  21.8 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=1 bench.py --sync ddp_nosync --b 96 --out results\p1_b96_ns_r3.json
+  21.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 train.py --b 192 --tag s1_single
+  39.6 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 train.py --b 96 --tag s2_ddp
+  40.1 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 train.py --b 96 --tag w_p1
+  37.5 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --standalone --nproc_per_node=2 train.py --b 96 --lr 0.04 --tag w_p2_lin
+  41.2 s
+D:\maksLabs\lab6\.venv\Scripts\python.exe -X utf8 launch.py --nnodes=1 --nproc_per_node=2 --max-restarts=1 --rdzv-backend=static --master-addr=127.0.0.1 --master-port=29500 --node-rank=0 train.py --b 96 --ckpt-interval 10 --fail-step 25 --tag f5
+Traceback (most recent call last):
+  File "d:\maksLabs\lab6\run_all.py", line 69, in <module>
+    main()
+    ~~~~^^
+  File "d:\maksLabs\lab6\run_all.py", line 64, in main
+    run(torchrun(2, "train.py", "--b", str(b_half), "--ckpt-interval", str(cm.K_C), "--fail-step", str(cm.S_F), "--tag", "f5", extra=extra), "f5.log")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\maksLabs\lab6\run_all.py", line 18, in run
+    subprocess.run(cmd, check=True, cwd=HERE, stdout=f, stderr=subprocess.STDOUT)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['D:\\maksLabs\\lab6\\.venv\\Scripts\\python.exe', '-X', 'utf8', 'launch.py', '--nnodes=1', '--nproc_per_node=2', '--max-restarts=1', '--rdzv-backend=static', '--master-addr=127.0.0.1', '--master-port=29500', '--node-rank=0', 'train.py', '--b', '96', '--ckpt-interval', '10', '--fail-step', '25', '--tag', 'f5']' returned non-zero exit status 1.

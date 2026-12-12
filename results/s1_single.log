@@ -1,0 +1,1 @@
+{"tag": "s1_single", "world": 1, "b": 192, "B": 192, "lr": 0.02, "epochs": 3, "steps_per_epoch": 36, "total_steps": 108, "acc": 0.7755042385267465, "auc": 0.9592709979438443, "max_loss_last_epoch": 1.0832104682922363, "final_loss": 0.6407493948936462, "diverged": false, "n_th": 3}
